@@ -7,7 +7,7 @@ import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import kz.keremet.market.model.User;
+import kz.keremet.market.model.user.User;
 import kz.keremet.market.service.UserService;
 import lombok.NonNull;
 import lombok.RequiredArgsConstructor;

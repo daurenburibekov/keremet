@@ -1,7 +1,7 @@
 package kz.keremet.market.repo;
 
 
-import kz.keremet.market.model.User;
+import kz.keremet.market.model.user.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

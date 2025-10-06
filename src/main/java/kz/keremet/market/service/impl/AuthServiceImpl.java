@@ -6,7 +6,7 @@ import kz.keremet.market.dto.UserShortDto;
 import kz.keremet.market.exception.CustomException;
 import kz.keremet.market.jwt.JwtService;
 import kz.keremet.market.mapper.UserMapper;
-import kz.keremet.market.model.User;
+import kz.keremet.market.model.user.User;
 import kz.keremet.market.repo.UserRepository;
 import kz.keremet.market.service.AuthService;
 import kz.keremet.market.service.UserService;

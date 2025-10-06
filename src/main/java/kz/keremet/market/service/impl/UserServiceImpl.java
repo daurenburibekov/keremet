@@ -1,7 +1,7 @@
 package kz.keremet.market.service.impl;
 
 
-import kz.keremet.market.model.User;
+import kz.keremet.market.model.user.User;
 import kz.keremet.market.repo.UserRepository;
 import kz.keremet.market.service.UserService;
 import lombok.RequiredArgsConstructor;

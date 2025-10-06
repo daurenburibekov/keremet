@@ -1,0 +1,35 @@
+package kz.keremet.market.model.catalog;
+
+import jakarta.persistence.*;
+import kz.keremet.market.model.common.BaseEntity;
+import kz.keremet.market.model.pricing.Price;
+import lombok.*;
+import java.util.*;
+
+@Entity
+@Table(name = "products")
+@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+public class Product extends BaseEntity {
+
+    @Column(nullable = false)
+    private String name;
+
+    private String unit;
+    private String sku;
+    private String description;
+
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "category_id", nullable = false)
+    private Category category;
+
+    // Базовые цены
+    @OneToOne(cascade = CascadeType.ALL, orphanRemoval = true)
+    @JoinColumn(name = "retail_price_id")
+    private Price retailPrice;
+
+    @OneToOne(cascade = CascadeType.ALL, orphanRemoval = true)
+    @JoinColumn(name = "corporate_price_id")
+    private Price corporatePrice;
+
+    private Boolean active = true;
+}

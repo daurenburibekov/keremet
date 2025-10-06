@@ -1,6 +1,6 @@
 package kz.keremet.market.service;
 
-import kz.keremet.market.model.User;
+import kz.keremet.market.model.user.User;
 import org.springframework.security.core.userdetails.UserDetailsService;
 
 
