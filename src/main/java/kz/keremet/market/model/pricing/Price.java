@@ -6,7 +6,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "prices")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Price {
 
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)

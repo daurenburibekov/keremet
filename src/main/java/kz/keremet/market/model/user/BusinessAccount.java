@@ -8,7 +8,11 @@ import java.util.*;
 
 @Entity
 @Table(name = "business_accounts")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class BusinessAccount extends BaseEntity {
 
     @Column(nullable = false)

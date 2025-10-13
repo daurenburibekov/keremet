@@ -7,7 +7,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "discount_targets")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class AppliedDiscount {
 
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)

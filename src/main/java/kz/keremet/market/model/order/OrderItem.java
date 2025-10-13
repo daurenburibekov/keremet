@@ -8,7 +8,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "order_items")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class OrderItem extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY) @JoinColumn(name = "order_id", nullable = false)

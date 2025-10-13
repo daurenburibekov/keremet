@@ -7,7 +7,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "divisions")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Division extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY)

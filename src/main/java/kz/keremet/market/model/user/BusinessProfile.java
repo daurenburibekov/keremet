@@ -6,7 +6,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "business_profiles")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class BusinessProfile extends BaseEntity {
 
     @OneToOne

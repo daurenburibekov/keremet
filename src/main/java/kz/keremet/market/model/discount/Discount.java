@@ -8,7 +8,11 @@ import java.util.*;
 
 @Entity
 @Table(name = "discounts")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Discount extends BaseEntity {
 
     @Column(nullable = false)

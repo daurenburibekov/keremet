@@ -8,7 +8,11 @@ import java.math.BigDecimal;
 
 @Entity
 @Table(name = "discount_tiers")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class DiscountTier extends BaseEntity {
 
     @ManyToOne(fetch = FetchType.LAZY)

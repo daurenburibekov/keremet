@@ -6,7 +6,11 @@ import lombok.*;
 
 @Entity
 @Table(name = "couriers")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Courier extends BaseEntity {
     private String name;
     private String phone;
